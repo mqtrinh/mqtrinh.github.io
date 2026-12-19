@@ -18,7 +18,16 @@
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:ital@0;1&display=swap" rel="stylesheet">
 			<link rel="stylesheet" href="../style.css" type="text/css" />
-			</head>
+				<script type="text/x-mathjax-config">
+	MathJax.Hub.Config({
+		//	only CommonHTML + matchFontHeight avoids vertical alignment problems
+		//	CommonHTML: { linebreaks: { automatic:true }, matchFontHeight: false, scale: 93.75 },
+		CommonHTML: { linebreaks: { automatic:true }, matchFontHeight: false},
+		tex2jax: { inlineMath: [ ["\\(", "\\)"] ], processEscapes: true},
+		TeX: {  equationNumbers:{autoNumber:"all"}, TagSide:"left" }
+	});
+</script>
+		</head>
 <body>
 	<!-- in Pandoc, a hack to include TeX macros -->
 	<span style="display:none";>
@@ -47,7 +56,7 @@
 Cell Biology by the Numbers, by Ron Milo and Rob Phillips
 </li>
 <li>
-<a class="tt" href="http://rumkin.com/tools/cipher/" target="_blank">web</a>
+<a class="tt" href="https://rumkin.com/tools/cipher/" target="_blank">web</a>
 Cipher Tools
 </li>
 <li>
@@ -147,7 +156,7 @@ Radios:
 Kong Community Radio (HKCR)
 </li>
 <li>
-<a class="tt" href="http://radio.garden/" target="_blank">web</a> Radio
+<a class="tt" href="https://radio.garden/" target="_blank">web</a> Radio
 Garden
 </li>
 <li>
@@ -175,16 +184,12 @@ Databases and utilities:
 Chrome Music Lab
 </li>
 <li>
-<a class="tt" href="http://143.50.47.149/cgi-bin/music/music.cgi" target="_blank">web</a>
-Database on Tone Rows
-</li>
-<li>
-<a class="tt" href="http://math047129.uni-graz.at/fripertinger/db/" target="_blank">web</a>
+<a class="tt" href="https://imsc.uni-graz.at/fripertinger/music/index.html" target="_blank">web</a>
 Database on Tone Rows and Tropes, by Harald Fripertinger and Peter
 Lackner
 </li>
 <li>
-<a class="tt" href="http://www.maqamworld.com/en/index.php" target="_blank">web</a>
+<a class="tt" href="https://www.maqamworld.com/en/index.php" target="_blank">web</a>
 MaqamWorld, by Johnny Farraj and Filip Todorov
 </li>
 <li>
@@ -199,10 +204,8 @@ OnlinePianist Virtual Online Keyboard
 <a class="tt" href="https://www.ragasurabhi.com/" target="_blank">web</a>
 Raga Surabhi
 </li>
-<li>
-<a class="tt" href="http://en.scorser.com/D/Sheet+music.html" target="_blank">web</a>
-ScorSer
-</li>
+<!--<li><a class="tt" href="http://en.scorser.com/D/Sheet+music.html" target="_blank">web</a>
+ScorSer</li>-->
 <li>
 <a class="tt" href="https://29a.ch/timestretch/" target="_blank">web</a>
 TimeStretch Player, by Jonas Wagner
@@ -217,15 +220,15 @@ Twelve-Tone Anthology, by Mark Gotham
 Miscellany:
 <ul>
 <li>
-<a class="tt" href="http://www.timusic.net/debreved/" target="_blank">web</a>
+<a class="tt" href="https://www.timusic.net/debreved/" target="_blank">web</a>
 deBreved, by Tim Davies
 </li>
 <li>
-<a class="tt" href="http://www.bruceduffie.com/intst.html" target="_blank">web</a>
+<a class="tt" href="https://www.bruceduffie.com/intst.html" target="_blank">web</a>
 Bruce Duffie Interviews
 </li>
 <li>
-<a class="tt" href="http://figures-of-speech.com/anciliary/about.htm" target="_blank">web</a>
+<a class="tt" href="https://figures-of-speech.com/anciliary/about.htm" target="_blank">web</a>
 Figures of Speech
 </li>
 <li>
@@ -237,13 +240,11 @@ Folksoundomy, at the Internet Archive
 Jazzinphoto
 </li>
 <li>
-<a class="tt" href="http://maqamlessons.com/" target="_blank">web</a>
+<a class="tt" href="https://maqamlessons.com/" target="_blank">web</a>
 Maqamlessons.com, by Sami Abu Shumays
 </li>
-<li>
-<a class="tt" href="http://nachumschoffmanthoughts.com/index.php?page=homepage" target="_blank">web</a>
-Nachum Schoffman
-</li>
+<!--<li><a class="tt" href="http://nachumschoffmanthoughts.com/index.php?page=homepage" target="_blank">web</a>
+Nachum Schoffman</li>-->
 <li>
 <a class="tt" href="https://viva.pressbooks.pub/openmusictheory/" target="_blank">web</a>
 Open Music Theory, at the Virtual Library of Virginia
@@ -253,13 +254,11 @@ Open Music Theory, at the Virtual Library of Virginia
 Orchestra Sounds, by Matthew Yasner
 </li>
 <li>
-<a class="tt" href="http://brassenswithenglish.blogspot.com/" target="_blank">web</a>
+<a class="tt" href="https://brassenswithenglish.blogspot.com/" target="_blank">web</a>
 The Songs of Georges Brassens with English Translation, by David Yendley
 </li>
-<li>
-<a class="tt" href="http://retiary.org/ls/" target="_blank">web</a>
-Laurie Spiegel’s Retiary Ramblings
-</li>
+<!--<li><a class="tt" href="http://retiary.org/ls/" target="_blank">web</a>
+Laurie Spiegel&rsquo;s Retiary Ramblings</li>-->
 <li>
 <a class="tt" href="https://supercollider.github.io/" target="_blank">web</a>
 SuperCollider
@@ -294,11 +293,11 @@ ABBYY Lingvo Live
 Amarahāsa
 </li>
 <li>
-<a class="tt" href="http://arabic.desert-sky.net/about.html" target="_blank">web</a>
+<a class="tt" href="https://arabic.desert-sky.net/about.html" target="_blank">web</a>
 Arabic Learning Resources
 </li>
 <li>
-<a class="tt" href="http://www.jamesbarrettmorison.com/sumerian.html" target="_blank">web</a>
+<a class="tt" href="https://www.jamesbarrettmorison.com/sumerian.html" target="_blank">web</a>
 Conversational Sumerian, by James Barrett-Morison
 </li>
 <li>
@@ -309,18 +308,15 @@ Cuneiform Digital Library Initiative (CDLI)
 <a class="tt" href="https://home.zcu.cz/~ksaskova/" target="_blank">web</a>
 Cuneiform Sign List, by Kateřina Šašková
 </li>
-<li>
-<a class="tt" href="http://www.buddhism-dict.net/" target="_blank">web</a>
-Dictionaries for the Study of Buddhist and East Asian Language and
-Thought
-</li>
+<!--<li><a class="tt" href="http://www.buddhism-dict.net/" target="_blank">web</a>
+Dictionaries for the Study of Buddhist and East Asian Language and Thought</li>-->
 <li>
 <a class="tt" href="https://etcsl.orinst.ox.ac.uk/" target="_blank">web</a>
 The Electronic Text Corpus of Sumerian Literature, by the University of
 Oxford
 </li>
 <li>
-<a class="tt" href="http://www.medievalnubia.info/dev/index.php/Guide_to_the_Texts" target="_blank">web</a>
+<a class="tt" href="https://www.medievalnubia.info/dev/index.php/Guide_to_the_Texts" target="_blank">web</a>
 A Guide to the Texts of Medieval Nubia, by Grzegorz Ochała and Giovanni
 R. Ruffini
 </li>
@@ -329,11 +325,11 @@ R. Ruffini
 isiZulu.net: Bilingual Zulu-English Dictionary
 </li>
 <li>
-<a class="tt" href="http://lexicity.com/" target="_blank">web</a>
+<a class="tt" href="https://web.archive.org/web/20230918060629/http://lexicity.com/" target="_blank">web</a>
 Lexicity
 </li>
 <li>
-<a class="tt" href="http://indwellinglanguage.com/limen-a-latin-teaching-portal/" target="_blank">web</a>
+<a class="tt" href="https://indwellinglanguage.com/limen-a-latin-teaching-portal/" target="_blank">web</a>
 LIMEN
 </li>
 <li>
@@ -349,7 +345,7 @@ The Tower of Babel, by Sergei and George Starostin
 World Atlas of Language Structures Online
 </li>
 <li>
-<a class="tt" href="http://zhongwen.com/" target="_blank">web</a>
+<a class="tt" href="https://zhongwen.com/" target="_blank">web</a>
 Zhongwen.com (<i>Chinese Characters: A Genealogy and Dictionary</i>), by
 Rick Harbaugh
 </li>
@@ -361,11 +357,11 @@ Rick Harbaugh
 Ardalambion, by Helge Kåre Fauskanger
 </li>
 <li>
-<a class="tt" href="http://conlangery.com/" target="_blank">web</a>
+<a class="tt" href="https://conlangery.com/" target="_blank">web</a>
 Conlangery
 </li>
 <li>
-<a class="tt" href="http://jimhenry.conlang.org/gzb/gzb.htm" target="_blank">web</a>
+<a class="tt" href="https://jimhenry.conlang.org/gzb/gzb.htm" target="_blank">web</a>
 gjâ-zym-byn (gzb), by Jim Henry III
 </li>
 <li>
@@ -373,7 +369,7 @@ gjâ-zym-byn (gzb), by Jim Henry III
 Henrik Theiling’s Conlangs
 </li>
 <li>
-<a class="tt" href="http://www.ithkuil.net/" target="_blank">web</a>
+<a class="tt" href="https://www.ithkuil.net/" target="_blank">web</a>
 Ithkuil
 </li>
 <li>
@@ -384,11 +380,11 @@ Language Creation Society (Fiat Lingua)
 <h2 id="literature">Literature</h2>
 <ul>
 <li>
-<a class="tt" href="http://sickmyduck.narod.ru/" target="_blank">web</a>
+<a class="tt" href="https://sickmyduck.narod.ru/" target="_blank">web</a>
 Alpha Lunatic Pages (SF of Philip K. Dick)
 </li>
 <li>
-<a class="tt" href="http://www.anarchyishyperbole.com/" target="_blank">web</a>
+<a class="tt" href="https://www.anarchyishyperbole.com/" target="_blank">web</a>
 Anarchy is Hyperbole
 </li>
 <li>
@@ -404,11 +400,11 @@ John Ashbery’s Nest, by Yale University
 Bacchicstage, by George Theodoridis
 </li>
 <li>
-<a class="tt" href="http://jessamyn.com/barth/" target="_blank">web</a>
+<a class="tt" href="https://jessamyn.com/barth/" target="_blank">web</a>
 Donald Barthelme’s barthelmismo, by Jessamyn West
 </li>
 <li>
-<a class="tt" href="http://www.ruanyifeng.com/calvino/en/" target="_blank">web</a>
+<a class="tt" href="https://www.ruanyifeng.com/calvino/en/index.html" target="_blank">web</a>
 Italo Calvino in China, by Yifeng Ruan
 </li>
 <li>
@@ -431,14 +427,8 @@ Ekostories, by Isaac Yuen
 <a class="tt" href="https://www.fadedpage.com/index.php" target="_blank">web</a>
 FadedPage.com
 </li>
-<li>
-<a class="tt" href="http://www.feedbooks.com/publicdomain" target="_blank">web</a>
-FeedBooks: Public Domain
-</li>
-<li>
-<a class="tt" href="http://finwake.com/" target="_blank">web</a>
-Finnegans Wake
-</li>
+<!--<li><a class="tt" href="https://www.feedbooks.com/publicdomain" target="_blank">web</a>
+FeedBooks: Public Domain</li>-->
 <li>
 <a class="tt" href="http://greenbooks.theonering.net/" target="_blank">web</a>
 The GreenBooks of Middle-Earth
@@ -456,8 +446,6 @@ johnstoniatexts, by Ian Johnston
 <a class="tt" href="http://www.sevaj.dk/kharms/kharmseng.htm" target="_blank">web</a>
 Daniil Kharms, run by Kasper von Sevaj
 </li>
-<!--<li><a class="tt" href="http://libgen.rs/" target="_blank">web</a>
-Library Genesis</li>-->
 <li>
 <a class="tt" href="https://etc.usf.edu/lit2go/" target="_blank">web</a>
 Lit2Go
@@ -481,11 +469,11 @@ Marianne Moore: Poetry
 <!--<li><a class="tt" href="https://onlinereadfreenovel.com/" target="_blank">web</a>
 OnlineReadFreeNovel.com</li>-->
 <li>
-<a class="tt" href="http://poemsintranslation.blogspot.com/" target="_blank">web</a>
+<a class="tt" href="https://poemsintranslation.blogspot.com/" target="_blank">web</a>
 Poems Found in Translation, by A. Z. Foreman
 </li>
 <li>
-<a class="tt" href="http://essays.quotidiana.org/" target="_blank">web</a>
+<a class="tt" href="https://essays.quotidiana.org/" target="_blank">web</a>
 Quotidiana
 </li>
 <li>
@@ -531,7 +519,7 @@ Journey to the West Research, by Jim. R. McClanahan
 The Left Margin, by Jeremy Wikeley
 </li>
 <li>
-<a class="tt" href="http://thelittlewhiteattic.blogspot.com/" target="_blank">web</a>
+<a class="tt" href="https://thelittlewhiteattic.blogspot.com/" target="_blank">web</a>
 The Little White Attic, by Di
 </li>
 <li>
@@ -539,7 +527,7 @@ The Little White Attic, by Di
 The Mockingbird Sings, by Mark T. Kerstetter
 </li>
 <li>
-<a class="tt" href="http://nigeness.blogspot.com/" target="_blank">web</a>
+<a class="tt" href="https://nigeness.blogspot.com/" target="_blank">web</a>
 Nigeness
 </li>
 <li>
@@ -551,11 +539,11 @@ Science Fictional
 Sesquiotica, by James Harbeck
 </li>
 <li>
-<a class="tt" href="http://sixdegreesofsirthomas.blogspot.com/" target="_blank">web</a>
+<a class="tt" href="https://sixdegreesofsirthomas.blogspot.com/" target="_blank">web</a>
 Six Degrees of Sir Thomas Urquhart
 </li>
 <li>
-<a class="tt" href="http://totaldickhead.blogspot.com/" target="_blank">web</a>
+<a class="tt" href="https://totaldickhead.blogspot.com/" target="_blank">web</a>
 Total Dick-Head, by Ragle Gumm
 </li>
 <li>
@@ -566,10 +554,6 @@ Wuthering Expectations
 </div>
 <h2 id="miscellany">Miscellany</h2>
 <ul>
-<li>
-<a class="tt" href="https://caroline.milkyeggs.com/" target="_blank">web</a>
-Alameda &amp; FTX Archive (Caroline Ellison’s Tumblr)
-</li>
 <li>
 <a class="tt" href="http://chinesecheckers.vegard2.net/index.html" target="_blank">web</a>
 Chinese Checkers, by Vegard Krog Petersen
@@ -619,6 +603,10 @@ The Language of Lagomorphs
 <li>
 <a class="tt" href="http://www.zompist.com/" target="_blank">web</a>
 Mark Rosenfelder’s Metaverse (Zompist.com)
+</li>
+<li>
+<a class="tt" href="https://milkyeggs.com/" target="_blank">web</a>
+Milky Eggs
 </li>
 <li>
 <a class="tt" href="http://bactra.org/notebooks/" target="_blank">web</a>
